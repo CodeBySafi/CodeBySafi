@@ -2,7 +2,7 @@ Hi there, I'm Safiullah 👋
 
 👨‍💻 About Me
 
-🎓 Software Engineering Student (3nd Semester)
+🎓 Software Engineering Student (3rd Semester)
 
 🌱 Currently on a focused 4-month journey to learn Machine Learning from scratch.
 
